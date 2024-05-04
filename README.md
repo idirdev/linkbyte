@@ -184,3 +184,25 @@ The in-memory store (`src/lib/store.ts`) is designed to be easily replaced with 
 ## License
 
 MIT
+
+---
+
+## 🇫🇷 Français
+
+Raccourcisseur d'URL moderne et rapide avec analytiques intégrées. Construit avec Next.js, TypeScript et Tailwind CSS.
+
+### Fonctionnalités
+
+- **Raccourcir des URLs** — Créez instantanément des liens courts depuis n'importe quelle URL longue
+- **Analytiques de clics** — Suivez le nombre total de clics par lien avec des statistiques en temps réel
+- **Tableau de bord** — Visualisez tous vos liens et consultez un graphique des liens les plus populaires
+- **Codes personnalisés** — Choisissez vos propres codes courts pour des URLs brandées
+- **Copie en un clic** — Retour visuel "Copié !" immédiat
+- **Thème sombre** — Interface sombre soignée avec accents dégradés
+
+### Démarrage rapide
+
+```bash
+npm install
+npm run dev
+```
